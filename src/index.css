@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #8c6726;
+  --brand-secondary: #c87988;
+  --brand-background: #fcf8f8;
+  --brand-surface: #ffffff;
+  --brand-text: #231b1e;
+  --brand-muted: #6e5f64;
+  --brand-border: #efe2e4;
+  --brand-dark: #2b1d22;
+  --brand-primary-soft: #fbf5e9;
+  --brand-secondary-soft: #fdf0f2;
+  --brand-success: #059669;
+  --brand-danger: #dc2626;
+}
+
+@layer base {
+  html {
+    font-family: 'Vazirmatn', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-latin {
+  font-family: 'Plus Jakarta Sans', 'Vazirmatn', system-ui, sans-serif;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly for horizontal category strip on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
